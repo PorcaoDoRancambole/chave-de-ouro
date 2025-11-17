@@ -1,0 +1,202 @@
+/* --- RESET E BASE (Seu Estilo Fornecido) --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Georgia", serif;
+    background: #f4e6d4; /* Fundo Bege Claro */
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+
+/* --- CONTEÚDO CENTRAL/CONTAINER (Seu .content, Mapeado para .container) --- */
+.container {
+    width: 100%;
+    max-width: 850px;
+    background: #f7ecd9; /* Fundo Creme */
+    border: 3px solid #b48a68; /* Borda Marrom */
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.18);
+    padding: 40px; 
+    margin: 30px 15px; 
+}
+
+/* --- ESTILOS DE CABEÇALHO E TÍTULOS --- */
+
+.header {
+    background-color: transparent;
+    color: #4b2e1e;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+/* Título Principal (Adaptando o seu .menu h1) */
+.header h1 {
+    font-size: 2.8rem;
+    color: #5a2f1f;
+    letter-spacing: 3px;
+    margin: 0;
+    text-align: left;
+}
+
+/* Botão de Voltar (Seu Estilo Fornecido) */
+.btn-voltar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #641e1e; /* Marrom escuro/Vinho */
+    text-decoration: none;
+    color: #f7b731; /* Amarelo/Dourado */
+    font-size: 20px;
+    line-height: 1;
+    transition: background-color 0.3s;
+}
+
+.btn-voltar:hover {
+    background-color: #4b1616;
+}
+
+/* --- ESTILOS DAS RECEITAS (ITENS) --- */
+
+.receita-card {
+    background-color: transparent;
+    box-shadow: none;
+    margin-bottom: 35px;
+    padding-bottom: 25px;
+    
+    /* Linha divisória do seu .menu-item */
+    border-bottom: 1px dotted #b48a68; 
+    
+    display: flex; 
+    gap: 20px;
+}
+
+.receita-card:last-child {
+    border-bottom: none;
+}
+
+/* Título da Receita (Adaptando o seu .menu h2) */
+.receita-descricao h2 {
+    font-size: 1.9rem;
+    color: #4b2e1e;
+    border-bottom: 2px solid #b48a68;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+    margin-top: 0;
+}
+
+/* Subtítulos de Seção (Padrão, Saudável, Massa, Recheio) */
+.detalhe-bloco h3 {
+    color: #5a2f1f;
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 8px;
+}
+
+/* Estilo para listas e texto dentro do bloco */
+.detalhe-bloco ul, .detalhe-bloco p {
+    font-size: 1.1rem; /* Tamanho de texto legível */
+    color: #4b2e1e;
+}
+
+/* Opções Saudáveis (Maneira de destacar) */
+.saudavel {
+    background-color: #fff8e1; /* Fundo um pouco mais claro */
+    border-left: 5px solid #87654d; /* Linha lateral marrom */
+    padding: 10px 15px;
+    border-radius: 4px;
+}
+
+/* Nota/Descrições Menores (Adaptando o seu .menu-item small) */
+.nota {
+    display: block;
+    font-size: 0.85rem;
+    margin-top: 5px;
+    color: #87654d;
+    font-style: italic;
+}
+
+/* Imagem */
+.card-image-wrapper {
+    flex: 0 0 30%; 
+    max-width: 300px;
+    overflow: hidden;
+    border-radius: 6px;
+    border: 1px solid #b48a68;
+}
+
+.receita-imagem {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover; 
+}
+
+
+/* --- ESTILOS DA PÁGINA DE REFORMA --- */
+
+.reforma-content {
+    background-color: transparent;
+    box-shadow: none;
+    padding: 0;
+    margin-top: 0;
+    display: flex;
+    flex-direction: column; 
+    gap: 20px;
+}
+
+.reforma-texto {
+    border: 1px solid #b48a68;
+    padding: 20px;
+    border-radius: 6px;
+    background-color: #fdf5eb;
+}
+
+.reforma-texto p {
+    line-height: 1.6;
+    color: #4b2e1e;
+    text-align: justify;
+    font-size: 1.1rem;
+}
+
+/* --- Responsividade (Seu Estilo Fornecido e Ajustado) --- */
+@media (max-width: 650px) {
+    .container {
+        padding: 35px 25px; /* Reduz o padding como na sua regra .content */
+        margin: 15px;
+    }
+
+    .header h1 {
+        font-size: 2.2rem;
+    }
+
+    .receita-card {
+        flex-direction: column; 
+    }
+
+    .card-image-wrapper {
+        width: 100%;
+        max-width: none;
+        height: 200px;
+    }
+    
+    /* Adaptação do seu .menu-item para o bloco de receita */
+    .receita-card {
+        gap: 15px;
+    }
+
+    .reforma-content {
+        flex-direction: column;
+    }
+}

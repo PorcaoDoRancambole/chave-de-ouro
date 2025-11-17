@@ -1,0 +1,152 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #f4e6d4;
+    height: 100vh;
+}
+
+.tri{
+    position: fixed;
+    background: #5a0c0d;
+    top: 0;
+    width: 100px;
+    height: 310px;
+}
+
+.triangulo-esquerdo {
+    left: 0;
+    border-radius: 
+        0% 0% 95% 3% /
+        0% 0% 100% 90%;
+    transition: border-radius 0.3s ease;
+}
+
+.triangulo-direito {
+    right: 0;
+    border-radius: 
+        97% 0% 0% 92% /
+        0% 0% 100% 85%;
+    transition: border-radius 0.3s ease;
+}
+
+/* ondas */
+
+.onda{
+    position: fixed;
+}
+
+.onda1{
+    left: -20px;
+    top: 2px;
+}
+
+.onda2{
+    left: -50px;
+}
+
+.onda3{
+    top: -200px;
+    right: -197px;
+}
+
+.onda4{
+    top: -130px;
+    right: -220px;
+}
+
+/* conteudo */
+.content{
+    justify-content: start;
+    align-items: center;
+    display: flex;
+    align-content: start;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+/* logo */
+#logo{
+    width: 60%;
+    margin-top: 20%;
+}
+
+/* Container principal para o alinhamento e fundo */
+.titulo-chave-de-ouro {
+    background-color: #e6d6c3; 
+    padding: 10px; 
+    text-align: center; 
+}
+
+/* Estilo para "Chave DE Ouro" */
+.texto-superior {
+    font-family: 'Times New Roman', serif; 
+    font-size: 2em; 
+    color: #632b00; 
+    font-weight: normal; 
+    margin: 0; 
+    line-height: 1.2; 
+}
+
+/* Estilo para "CANTINA" */
+.texto-inferior {
+    font-family: Arial, sans-serif; 
+    font-size: 1.5em; 
+    color: #632b00; 
+    font-weight: bold; 
+    letter-spacing: 0.2em; 
+    margin: 0;
+    text-transform: uppercase;
+}
+
+h4{
+    color: #f1a20b;
+    padding: 15px 25px;
+    border-radius: 12px;
+    margin-top: 25px;
+    text-align: center;
+}
+
+.menu-container {
+    padding: 20px;
+    width: 200px; 
+    color: #632b00; 
+}
+
+.menu-titulo {
+    font-family: Arial, sans-serif; 
+    font-size: 1.4em;
+    font-weight: bold;
+    margin: 10px 0 5px 0;
+}
+
+.menu-lista {
+    list-style: none; 
+    padding: 0;
+    margin-bottom: 20px; 
+}
+
+.menu-item {
+    display: block;
+    text-decoration: none; 
+    color: #632b00; 
+    font-family: 'Times New Roman', serif; 
+    font-size: 1.1em;
+    padding: 5px 0 5px 25px; 
+    position: relative; 
+}
+
+.menu-item::before {
+    content: '➥'; 
+    color: #cc9933; 
+    font-size: 0.8em;
+    position: absolute;
+    left: 0; 
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.menu-item:hover {
+    text-decoration: underline;
+    opacity: 0.8;
+}
+

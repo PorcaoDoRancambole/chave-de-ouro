@@ -1,0 +1,105 @@
+/* Reset e base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Georgia", serif;
+    background: #f4e6d4;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+
+/* Conteúdo central do cardápio */
+.content {
+    width: 100%;
+    max-width: 850px;
+    background: #f7ecd9;
+    border: 3px solid #b48a68;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.18);
+}
+
+/* Seções do menu */
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+/* Títulos principais */
+.menu h1 {
+    text-align: center;
+    font-size: 3rem;
+    color: #5a2f1f;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+/* Títulos das categorias */
+.menu h2 {
+    font-size: 1.9rem;
+    color: #4b2e1e;
+    border-bottom: 2px solid #b48a68;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+/* Itens individuais */
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 10px 0;
+    border-bottom: 1px dotted #b48a68;
+    font-size: 1.2rem;
+    color: #4b2e1e;
+}
+
+/* Descrições menores */
+.menu-item small {
+    display: block;
+    font-size: 0.85rem;
+    margin-top: 5px;
+    color: #87654d;
+}
+
+.btn-voltar {
+  /* 1. Aparência do Contêiner (Círculo) */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px; /* Ajuste o tamanho conforme necessário */
+  height: 40px;
+  border-radius: 50%;
+  background-color: #641e1e; /* Marrom escuro/Vinho */
+  text-decoration: none; /* Remove o sublinhado do link */
+
+  /* 2. Aparência do Símbolo (Setas) */
+  color: #f7b731; /* Amarelo/Dourado */
+  font-size: 20px; /* Ajuste o tamanho da seta */
+  line-height: 1; /* Ajuda a centralizar verticalmente em alguns navegadores */
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+    .content {
+        padding: 35px 25px;
+    }
+
+    .menu h1 {
+        font-size: 2.4rem;
+    }
+
+    .menu h2 {
+        font-size: 1.6rem;
+    }
+
+    .menu-item {
+        flex-direction: column;
+        gap: 5px;
+    }
+}

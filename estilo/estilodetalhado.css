@@ -1,0 +1,125 @@
+/* --- Estilos Gerais --- */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4; /* Fundo claro da página */
+    color: #333;
+}
+
+.container {
+    padding: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* --- Estilo do Botão de Voltar (Mantido) --- */
+.header {
+    background-color: #7b241e; /* Cor escura do botão de voltar */
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.btn-voltar {
+    /* 1. Aparência do Contêiner (Círculo) */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px; 
+    height: 40px;
+    border-radius: 50%;
+    background-color: #641e1e; /* Marrom escuro/Vinho */
+    text-decoration: none; 
+
+    /* 2. Aparência do Símbolo (Setas) */
+    color: #f7b731; /* Amarelo/Dourado */
+    font-size: 20px; 
+    line-height: 1;
+    transition: background-color 0.3s;
+}
+
+.btn-voltar:hover {
+    background-color: #4b1616;
+}
+
+/* --- Estilos das Receitas (Descrição + Imagem) --- */
+
+.receita-card {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 25px;
+    padding: 20px;
+    display: flex; /* Para alinhar imagem e descrição lado a lado */
+    gap: 20px;
+}
+
+/* Imagem */
+.card-image-wrapper {
+    flex: 0 0 30%; /* A imagem ocupa 30% do espaço */
+    max-width: 300px;
+    overflow: hidden;
+    border-radius: 6px;
+}
+
+.receita-imagem {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover; /* Garante que a imagem preencha o espaço sem distorcer */
+}
+
+/* Descrição */
+.receita-descricao {
+    flex: 1; /* A descrição ocupa o restante do espaço */
+}
+
+.receita-descricao h2 {
+    color: #7b241e; /* Título principal da receita com a cor escura do design */
+    margin-top: 0;
+}
+
+.detalhe-bloco {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.detalhe-bloco h3 {
+    color: #f7b731; /* Títulos menores (Padrão, Saudável) com a cor dourada */
+    margin-top: 0;
+}
+
+.nota {
+    font-size: 0.9em;
+    font-style: italic;
+    color: #666;
+}
+
+.detalhe-bloco ul {
+    list-style: disc;
+    margin-left: 20px;
+    padding: 0;
+}
+
+/* Estilo para a opção saudável (exemplo de personalização) */
+.saudavel {
+    background-color: #fff8e1; /* Fundo levemente amarelado */
+    border-left: 5px solid #f7b731;
+}
+
+/* --- Responsividade (Para telas menores) --- */
+@media (max-width: 600px) {
+    .receita-card {
+        flex-direction: column; /* Empilha imagem e descrição em telas pequenas */
+    }
+
+    .card-image-wrapper {
+        width: 100%;
+        max-width: none;
+    }
+}
